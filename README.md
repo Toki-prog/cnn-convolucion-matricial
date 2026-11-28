@@ -42,7 +42,7 @@ El filtro de Sobel responde con valor máximo (1020) justo donde está el borde,
 
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/TU-USUARIO/cnn-convolucion-matricial.git
+   git clone https://github.com/Toki-prog/cnn-convolucion-matricial.git
    cd cnn-convolucion-matricial
    ```
 2. Instala las dependencias:
